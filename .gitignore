@@ -1,0 +1,13 @@
+# Django secrets
+.env
+
+# Database
+*.sqlite3
+
+# Python virtual environment
+djangoenv/
+__pycache__/
+
+# IDE settings
+.theia/
+.vscode/
